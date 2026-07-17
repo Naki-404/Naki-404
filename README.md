@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Alisher 👋
 
-<!--
-**Naki-404/Naki-404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-year Cybersecurity student at Astana IT University (AITU)
+📍 Astana, Kazakhstan
+🎂 22 years old
+🚀 Always learning, building, and improving
 
-Here are some ideas to get you started:
+## 💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about cybersecurity, programming, and web development. I enjoy learning new technologies, creating useful projects, and solving real-world problems.
+
+## 🛠 Tech Stack
+
+* 🐍 Python
+* ⚡ C++
+* 🔷 C#
+* 🌐 HTML • CSS • JavaScript
+* 🎨 Responsive Web Development
+* 🤖 Telegram Bot DevelopmentAX
+* 🔧 Git & GitHub
+* 💡 Vibe Coding
+
+## 📚 Currently Learning
+
+* 🔐 Cybersecurity
+* 🌍 Web Technologies
+* 🛡 Threat Analysis
+* ☁ Modern Development Tools
+
+## 🏆 Certifications
+
+* 📜 Cisco Networking Academy (Cisco NetAcad)
+* 🌐 Networking Fundamentals
+* 🛡 Cybersecurity & Threat Analysis courses
+
+## 🎯 Goals
+
+* Build useful and secure applications
+* Improve my programming skills every day
+* Learn new technologies and frameworks
+* Contribute to open-source projects
+* Start a career in cybersecurity
+
+## 📫 Connect with Me
+
+* GitHub: **Naki-404**
+* Telegram: **Nakidev**
+* 📍 Astana, Kazakhstan
+
+> *"Keep learning. Keep building. Keep improving."*
